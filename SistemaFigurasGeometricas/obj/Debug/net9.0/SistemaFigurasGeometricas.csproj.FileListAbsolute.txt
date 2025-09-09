@@ -1,0 +1,14 @@
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\bin\Debug\net9.0\SistemaFigurasGeometricas.exe
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\bin\Debug\net9.0\SistemaFigurasGeometricas.deps.json
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\bin\Debug\net9.0\SistemaFigurasGeometricas.runtimeconfig.json
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\bin\Debug\net9.0\SistemaFigurasGeometricas.dll
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\bin\Debug\net9.0\SistemaFigurasGeometricas.pdb
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\SistemaFigurasGeometricas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\SistemaFigurasGeometricas.AssemblyInfoInputs.cache
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\SistemaFigurasGeometricas.AssemblyInfo.cs
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\SistemaFigurasGeometricas.csproj.CoreCompileInputs.cache
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\SistemaFigurasGeometricas.dll
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\refint\SistemaFigurasGeometricas.dll
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\SistemaFigurasGeometricas.pdb
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\SistemaFigurasGeometricas.genruntimeconfig.cache
+C:\Users\Trabalho\ProjetosProgramacao\UCL\Atividade N1\SistemaFigurasGeometricas\obj\Debug\net9.0\ref\SistemaFigurasGeometricas.dll
